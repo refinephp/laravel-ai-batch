@@ -38,7 +38,7 @@ jobs:
       fail-fast: false
       matrix:
         # The exact supported floor, then the newest release of each supported minor.
-        ai: ['0.9.0', '0.9.*', '0.10.*', '0.11.*', '1.0.*']
+        ai: ['0.9.0', '0.9.*', '0.10.*', '0.11.*', '1.0.*', '1.1.*', '1.2.*', '1.3.*', '1.4.*', '1.5.*']
 
     name: laravel/ai ${{ matrix.ai }}
 
