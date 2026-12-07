@@ -4,6 +4,20 @@ All notable changes to Laravel AI Batch will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- Support for `laravel/ai` 1.1.x through 1.5.x.
+- `laravel/ai` 1.1.x through 1.5.x CI jobs.
+
+### Changed
+
+- Widened the `laravel/ai` constraint from `>=0.9.0 <1.1` to `>=0.9.0 <1.6`. The request building
+  surface the resolver drives is unchanged from 1.0.0 through 1.5.0.
+- Documented the request body differences these releases introduce: new default OpenAI text
+  models in 1.1 and 1.5, a `load_skill` tool on agents that implement `HasSkills` from 1.1, and
+  `text` provider options that merge with structured output from 1.2. See
+  [Compatibility](docs/compatibility.md#behavior-that-varies-across-supported-laravel-ai-versions).
+
 ## [0.3.0] - 2026-09-29
 
 ### Added
