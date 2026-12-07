@@ -4,6 +4,8 @@ All notable changes to Laravel AI Batch will be documented in this file.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-07
+
 ### Added
 
 - Support for `laravel/ai` 1.1.x through 1.5.x.
