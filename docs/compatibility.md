@@ -4,9 +4,9 @@
 
 | PHP | Laravel | Laravel AI |
 | --- | --- | --- |
-| 8.3 | 12, 13 | 0.9.x, 0.10.x, 0.11.x, 1.0.x to 1.5.x |
-| 8.4 | 12, 13 | 0.9.x, 0.10.x, 0.11.x, 1.0.x to 1.5.x |
-| 8.5 | 13 | 0.9.x, 0.10.x, 0.11.x, 1.0.x to 1.5.x |
+| 8.3 | 12, 13 | 0.9.x, 0.10.x, 0.11.x, 1.0.x to 1.6.x |
+| 8.4 | 12, 13 | 0.9.x, 0.10.x, 0.11.x, 1.0.x to 1.6.x |
+| 8.5 | 13 | 0.9.x, 0.10.x, 0.11.x, 1.0.x to 1.6.x |
 
 Laravel 12 is excluded on PHP 8.5 in CI to match the current upstream Laravel AI matrix.
 
@@ -21,7 +21,7 @@ That method and `AgentPrompt::__construct()` are not public API, and Laravel AI 
 - Structural parity tests compare batch resolution against the real synchronous request captured by Laravel HTTP fakes.
 - No-stray-request assertions cover batch resolution.
 
-Both coupling points are byte-identical from 0.9.0 through 0.11.2, and their leading parameters are unchanged from 1.0.0 through 1.5.0. The full suite passes against 0.9.0, 0.9.1, 0.10.x, 0.11.x, and 1.0.x through 1.5.x. The 0.10 and 0.11 breaking changes are confined to conversation participants, event constructors, streaming exceptions, and provider failover, none of which this package touches. Of the 1.0 breaking changes, only the agent middleware contract affects request resolution; see [Agent middleware](#agent-middleware). The 1.2 and 1.4 upgrade notes cover classification signatures and OpenAI billing exceptions, neither of which this package touches.
+Both coupling points are byte-identical from 0.9.0 through 0.11.2, and their leading parameters are unchanged from 1.0.0 through 1.6.0. The full suite passes against 0.9.0, 0.9.1, 0.10.x, 0.11.x, and 1.0.x through 1.6.x. The 0.10 and 0.11 breaking changes are confined to conversation participants, event constructors, streaming exceptions, and provider failover, none of which this package touches. Of the 1.0 breaking changes, only the agent middleware contract affects request resolution; see [Agent middleware](#agent-middleware). The 1.2 and 1.4 upgrade notes cover classification signatures and OpenAI billing exceptions, neither of which this package touches.
 
 Laravel AI 0.9.0 is the hard floor. It is the release that introduced the step-based text generation architecture this package hooks: `StepContext`, `StepResponse`, the `StepTextGateway` contract, and `OpenAiGateway::buildStepBody()` are all absent from 0.8.1 and earlier, so the adapter cannot load against them at all.
 

@@ -4,6 +4,20 @@ All notable changes to Laravel AI Batch will be documented in this file.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-10
+
+### Added
+
+- Support for `laravel/ai` 1.6.x.
+- A `laravel/ai` 1.6.x CI job.
+
+### Changed
+
+- Widened the `laravel/ai` constraint from `>=0.9.0 <1.6` to `>=0.9.0 <1.7`. The request building
+  surface the resolver drives is unchanged in 1.6.0, which leaves the OpenAI gateway, prompt, and
+  step classes untouched.
+- Refreshed locked development dependencies.
+
 ## [0.4.0] - 2026-12-07
 
 ### Added
